@@ -121,6 +121,11 @@ export const PROJECTS: Project[] = [
         url: 'assets/projects/shop/filters.png',
         poster: 'assets/projects/shop/filters.png',
         caption: 'Possible filters'
+      },
+      {
+        type: 'yt',
+        url: 'fIbZ1adbTQQ',
+        caption: 'Application demonstration'
       }
     ],
 

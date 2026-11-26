@@ -130,7 +130,7 @@ export const PROJECTS: Project[] = [
     ],
 
     githubUrl: 'https://github.com/Estrella-BR/project-shop',
-    demoUrl: 'https://shop-project-ebr.netlify.app',
+    demoUrl: 'https://projectshop.cloud-app.online/',
     featured: true
   },
   {

@@ -24,7 +24,7 @@
   font-size: 12px;
 }
 
-.featured {
+.date {
   color: #D49AA8;
   font-size: 11px;
 }
@@ -61,10 +61,10 @@ h3 {
   padding: 10px 0;
 
   border: none;
-  border-bottom: 1px solid #722f45;
+  border-bottom: 1px solid var(--border);
   background: transparent;
 
-  color: #d18ba0;
+  color: var(--wine);
   font: inherit;
   cursor: pointer;
 

@@ -1,30 +1,31 @@
 <section id="home" class="hero">
     <div class="container">
+        <span class="availability">
+            <span class="dot"></span>
+            Open to opportunities
+        </span>
 
-    <span class="availability">
-        <span class="dot"></span>
-        Open to opportunities
-    </span>
+        <div>
+            <h1>Hi, I'm </h1>
+            <h1 class="hero-name">{{ portfolio.name }}</h1>
+        </div>
 
-    <h1>Hi, I'm {{ portfolio.name }}.</h1>
+        <h2>{{ portfolio.role }}</h2>
 
-    <h2>{{ portfolio.role }}</h2>
+        <p class="hero-description">
+            {{ portfolio.introduction }}
+        </p>
 
-    <p class="hero-description">
-        {{ portfolio.introduction }}
-    </p>
+        <div class="hero-actions">
+            <a href="#projects" class="btn-primary">
+            View projects
+            </a>
 
-    <div class="hero-actions">
-        <a href="#projects" class="btn-primary">
-        View projects
-        </a>
-
-        <a [href]="portfolio.cvUrl"
-            class="btn-secondary"
-            download>
-        Download CV ↓
-        </a>
-    </div>
-
+            <a [href]="portfolio.cvUrl"
+                class="btn-secondary"
+                download>
+            Download CV ↓
+            </a>
+        </div>
     </div>
 </section>

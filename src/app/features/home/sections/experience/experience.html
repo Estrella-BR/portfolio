@@ -9,22 +9,19 @@
 
     @for (experience of experiences; track experience.company) {
         <article class="experience-card">
-
-        <div class="experience-header">
-            <div>
-            <h3>{{ experience.company }}</h3>
-            <p>{{ experience.position }}</p>
-            <span>{{ experience.department }}</span>
+            <div class="experience-header">
+                <div>
+                    <h3>{{ experience.company }}</h3>
+                    <p>{{ experience.position }}</p>
+                    <span>{{ experience.department }}</span>
+                </div>
+                <span class="period">{{ experience.period }}</span>
             </div>
 
-            <span class="period">{{ experience.period }}</span>
-        </div>
-
-        <p class="description">
-            {{ experience.description }}
-        </p>
-
-        <app-tag-list [tags]="experience.technologies" />
+            <p class="description">
+                {{ experience.description }}
+            </p>
+            <app-tag-list [tags]="experience.technologies" />
 
         </article>
     }

@@ -1,8 +1,8 @@
 import { Component } from '@angular/core';
 import { SKILL_GROUPS } from '../../../../core/data/portfolio';
-import { TagList } from '../../../../shared/tag-list/tag-list';
+import { TagList } from '../../../components/tag-list/tag-list';
 import { Title } from '@angular/platform-browser';
-import { SectionTitle } from '../../../../shared/section-title/section-title';
+import { SectionTitle } from '../../../components/section-title/section-title';
 
 @Component({
   imports: [SectionTitle, TagList],

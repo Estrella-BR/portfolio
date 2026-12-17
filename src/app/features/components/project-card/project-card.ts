@@ -1,5 +1,5 @@
 import { Component, input,signal } from '@angular/core';
-import { Project } from '../../core/models/project';
+import { Project } from '../../../core/models/project';
 import { TagList } from '../tag-list/tag-list';
 import { ProjectDetailsComponent } from '../project-detail/project-detail';
 

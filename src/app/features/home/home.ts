@@ -4,9 +4,9 @@ import { About } from './sections/about/about';
 import { Experience } from './sections/experience/experience';
 import { Projects } from './sections/projects/projects';
 import { Footer } from '../../shared/footer/footer';
-import { Navbar } from '../../shared/navbar/navbar';
 import { Skills } from './sections/skills/skills';
 import { Contact } from './sections/contact/contact';
+import { Education } from './sections/education/education';
 
 @Component({
   selector: 'app-home',
@@ -17,10 +17,10 @@ import { Contact } from './sections/contact/contact';
     Experience,
     Projects,
     Footer,
-    Navbar, 
     Skills,
-    Contact
-  ],
+    Contact,
+    Education
+],
   templateUrl: './home.html'
 })
 export class HomeComponent {}

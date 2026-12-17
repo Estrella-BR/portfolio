@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { PROJECTS } from '../../../../core/data/portfolio';
-import { ProjectCard } from '../../../../shared/project-card/project-card';
-import { SectionTitle } from '../../../../shared/section-title/section-title';
+import { ProjectCard } from '../../../components/project-card/project-card';
+import { SectionTitle } from '../../../components/section-title/section-title';
 
 @Component({
   imports: [SectionTitle, ProjectCard],

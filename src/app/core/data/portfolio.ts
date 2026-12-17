@@ -2,6 +2,8 @@
 import { Project } from '../models/project';
 import { SkillGroup } from '../models/skill-group';
 import { Experience } from '../models/experience';
+import { Class } from '../models/class';
+import { Certification } from '../models/certification';
 
 export const PORTFOLIO = {
   name: 'Estrella',
@@ -21,14 +23,44 @@ export const PORTFOLIO = {
 
   location: 'Valencia, Spain',
 
-  cvUrl: 'assets/personal/CVE.pdf',
+  cvUrl: 'assets/personal/CV.pdf',
 
-  education: {
-    degree: 'BSc in Multimedia Engineering',
-    institution: 'University of Valencia',
-    period: '2022 - 2026'
-  }
 };
+export const CERTIFICATIONS: Certification[] = [
+ {
+    name: 'Evaluate AI Applications',
+    issuer: 'OpenAi Academy',
+    date: '2026-12-15',
+    url: 'https://oaiacademy.credential.net/1da27797-752f-4d46-b72d-28ba400acf98#acc.7VWvA1UI'
+  },
+  {
+    name: 'Scope AI Solutions',
+    issuer: 'OpenAi Academy',
+    date: '2026-12-06',
+    url: 'https://oaiacademy.credential.net/1da27797-752f-4d46-b72d-28ba400acf98#acc.7VWvA1UI'
+  },
+  {
+    name: 'AI Foundations',
+    issuer: 'OpenAi Academy',
+    date: '2026-11-29',
+    url: 'https://oaiacademy.credential.net/1da27797-752f-4d46-b72d-28ba400acf98#acc.7VWvA1UI'
+  },
+  {
+    name: 'English B2',
+    issuer: 'University of Valencia',
+    date: '2026-09-20',
+    file: 'assets/personal/CertificadoPacleB2.pdf'
+  }
+];
+
+export const CLASSES: Class[] = [
+  {
+    name: 'BSc in Multimedia Engineering',
+    institution: 'University of Valencia',
+    startDate: '2022-09-01',
+    finishDate: '2026-06-30'
+  },
+];
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
@@ -40,8 +72,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
     skills: ['Angular', 'TypeScript', 'JavaScript', 'HTML', 'CSS']
   },
   {
-    title: 'Databases',
-    skills: ['PostgreSQL', 'MySQL']
+    title: 'Others',
+    skills: ['PostgreSQL', 'MySQL', 'C++', 'Python', 'C#', 'Unity', 'VR']
   },
   {
     title: 'Tools',

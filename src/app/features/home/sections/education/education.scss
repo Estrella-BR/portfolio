@@ -1,0 +1,41 @@
+.block-title{
+    color: var(--secondary-highlight);
+}
+
+.certifications-list{
+      display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+swiper-container:hover {
+  cursor: grab;
+}
+
+swiper-container::part(bullet) {
+  width: 8px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.25);
+  opacity: 1;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+swiper-container::part(bullet-active) {
+  width: 22px;
+  border-radius: 4px;
+  background: #e11d2a;
+}
+
+swiper-container::part(button-prev),
+swiper-container::part(button-next) {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  color: #e11d2a;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+swiper-container::part(button-prev):hover,
+swiper-container::part(button-next):hover {
+  border-color: #e11d2a;
+}

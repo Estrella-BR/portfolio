@@ -1,7 +1,7 @@
 import { Component, input, output } from '@angular/core';
-import { Project } from '../../core/models/project';
+import { Project } from '../../../core/models/project';
 import { TagList } from '../tag-list/tag-list';
-import { Video } from '../../features/home/sections/video/video';
+import { Video } from '../../home/sections/video/video';
 
 @Component({
   selector: 'app-project-details',

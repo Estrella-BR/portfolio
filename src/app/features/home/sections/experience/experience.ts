@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { EXPERIENCES } from '../../../../core/data/portfolio';
-import { SectionTitle } from '../../../../shared/section-title/section-title';
-import { TagList } from '../../../../shared/tag-list/tag-list';
+import { SectionTitle } from '../../../components/section-title/section-title';
+import { TagList } from '../../../components/tag-list/tag-list';
 
 @Component({
   imports: [SectionTitle, TagList],

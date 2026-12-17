@@ -21,6 +21,7 @@
     "@angular/youtube-player": "^22.2.7",
     "express": "^5.1.0",
     "rxjs": "~7.8.0",
+    "swiper": "^14.5.0",
     "tslib": "^2.3.0"
   },
   "devDependencies": {

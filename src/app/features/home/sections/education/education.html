@@ -1,0 +1,46 @@
+
+<section id="education">
+  <div class="container">
+
+    <app-section-title
+      number="03"
+      label="Education"
+      title="Education & certifications"
+    />
+
+    <div class="education-content">
+
+      <!-- Academic education -->
+      <div class="education-block">
+        <h3 class="block-title">Academic background</h3>
+
+        @for(class of classes; track class.name) {
+            <app-class-card [class]="class" />
+        }
+      </div>
+
+      <!-- Certifications -->
+      <div class="certifications-block">
+        <h3 class="block-title">Certifications</h3>
+
+        <swiper-container
+            slides-per-view="1"
+            space-between="16"
+            loop="true"
+            autoplay="true"
+            autoplay-delay="7000"
+            navigation="true"
+            pagination="true"
+            breakpoints='{"640":{"slidesPerView":2},"1000":{"slidesPerView":3}}'
+            >
+            @for (cert of certifications; track cert.name) {
+                <swiper-slide>
+                        <app-certification-card [cert]="cert" />
+                </swiper-slide>
+            }
+            </swiper-container>
+      </div>
+
+    </div>
+  </div>
+</section>

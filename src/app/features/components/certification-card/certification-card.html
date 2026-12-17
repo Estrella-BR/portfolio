@@ -1,0 +1,32 @@
+<div class="certification-item">
+    <div class="certification-info">
+        <h4>{{ cert().name }}</h4>
+        <p>{{ cert().issuer }}</p>
+        <p>{{ cert().date }}</p>
+    @if (cert().url) {
+        <div class="certification-link">
+            <a
+                [href]="cert().url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="certification-link"
+            >
+                View link ↗
+            </a>
+        </div>
+    }
+     @if (cert().file) {
+        <div class="certification-link">
+            <a
+                [href]="cert().file"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="certification-link"
+            >
+                View certificate ↗
+            </a>
+        </div>
+    }
+    </div>
+
+</div>
